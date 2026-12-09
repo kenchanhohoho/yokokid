@@ -1,6 +1,46 @@
 {
-  "generatedAt": "2026-12-09T00:02:27+09:00",
+  "generatedAt": "2026-12-10T02:31:59+09:00",
   "events": [
+    {
+      "id": "zoorasia-bbaab3375050",
+      "title": "「サンタさんのお手伝いをしよう！ デジタルスタンプラリー」を開催します。",
+      "description": "よこはま動物園ズーラシアのイベント。",
+      "source": {
+        "id": "zoorasia",
+        "name": "よこはま動物園ズーラシア",
+        "url": "https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/event/"
+      },
+      "venue": {
+        "name": "よこはま動物園ズーラシア",
+        "address": "横浜市旭区上白根町1175-1",
+        "ward": "旭区",
+        "lat": 35.5046,
+        "lon": 139.5188
+      },
+      "dates": [
+        {
+          "start": "2026-12-20T00:00:00+09:00",
+          "end": "2026-12-27T00:00:00+09:00"
+        }
+      ],
+      "ageMin": 0,
+      "ageMax": 99,
+      "ageText": "どなたでも",
+      "price": {
+        "type": "paid",
+        "amount": null,
+        "text": "入園料が必要(詳細は公式ページ)"
+      },
+      "indoor": false,
+      "categories": [
+        "自然",
+        "体験"
+      ],
+      "registrationRequired": null,
+      "registrationDeadline": null,
+      "url": "https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/details/2026/post-559027.php",
+      "fetchedAt": "2026-12-10T02:31:12+09:00"
+    },
     {
       "id": "zoorasia-cdb87352f740",
       "title": "12月19日（土）無料ご招待「ウエインズデー」を開催します！！",
@@ -39,7 +79,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/details/2026/1219.php",
-      "fetchedAt": "2026-12-09T00:01:40+09:00"
+      "fetchedAt": "2026-12-10T02:31:12+09:00"
     },
     {
       "id": "zoorasia-b938341a3129",
@@ -79,7 +119,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/details/2026/post-559002.php",
-      "fetchedAt": "2026-12-09T00:01:40+09:00"
+      "fetchedAt": "2026-12-10T02:31:12+09:00"
     },
     {
       "id": "zoorasia-def654645c0f",
@@ -119,7 +159,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/details/2026/post-558997.php",
-      "fetchedAt": "2026-12-09T00:01:40+09:00"
+      "fetchedAt": "2026-12-10T02:31:12+09:00"
     },
     {
       "id": "zoorasia-256c345f5987",
@@ -159,7 +199,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/details/2026/post-558996.php",
-      "fetchedAt": "2026-12-09T00:01:40+09:00"
+      "fetchedAt": "2026-12-10T02:31:12+09:00"
     },
     {
       "id": "zoorasia-32ea6b26ef1c",
@@ -199,7 +239,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/details/2026/post-558970.php",
-      "fetchedAt": "2026-12-09T00:01:40+09:00"
+      "fetchedAt": "2026-12-10T02:31:12+09:00"
     },
     {
       "id": "zoorasia-7ebac1e336c8",
@@ -239,7 +279,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/details/2026/english.php",
-      "fetchedAt": "2026-12-09T00:01:40+09:00"
+      "fetchedAt": "2026-12-10T02:31:12+09:00"
     },
     {
       "id": "zoorasia-b9c67a6e9491",
@@ -279,7 +319,47 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/details/2026/post-558716.php",
-      "fetchedAt": "2026-12-09T00:01:40+09:00"
+      "fetchedAt": "2026-12-10T02:31:12+09:00"
+    },
+    {
+      "id": "nogeyama-16cbce38784c",
+      "title": "「あなたの思い出をキーホルダーにしよう」　有料ワークショップ",
+      "description": "野毛山動物園のイベント。",
+      "source": {
+        "id": "nogeyama",
+        "name": "野毛山動物園",
+        "url": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/event/"
+      },
+      "venue": {
+        "name": "野毛山動物園",
+        "address": "横浜市西区老松町63-10",
+        "ward": "西区",
+        "lat": 35.4445,
+        "lon": 139.6235
+      },
+      "dates": [
+        {
+          "start": "2026-12-27T00:00:00+09:00",
+          "end": null
+        }
+      ],
+      "ageMin": 0,
+      "ageMax": 99,
+      "ageText": "どなたでも",
+      "price": {
+        "type": "paid",
+        "amount": null,
+        "text": "入園料が必要(詳細は公式ページ)"
+      },
+      "indoor": false,
+      "categories": [
+        "自然",
+        "体験"
+      ],
+      "registrationRequired": null,
+      "registrationDeadline": null,
+      "url": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/details/post-12-Keychain.php",
+      "fetchedAt": "2026-12-10T02:31:13+09:00"
     },
     {
       "id": "nogeyama-1190051e66d2",
@@ -319,7 +399,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/details/post-12009.php",
-      "fetchedAt": "2026-12-09T00:01:41+09:00"
+      "fetchedAt": "2026-12-10T02:31:13+09:00"
     },
     {
       "id": "nogeyama-3fc6b0b015e1",
@@ -359,7 +439,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/details/post-12045.php",
-      "fetchedAt": "2026-12-09T00:01:41+09:00"
+      "fetchedAt": "2026-12-10T02:31:13+09:00"
     },
     {
       "id": "nogeyama-f90071cfc10f",
@@ -399,7 +479,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/details/post-12034.php",
-      "fetchedAt": "2026-12-09T00:01:41+09:00"
+      "fetchedAt": "2026-12-10T02:31:13+09:00"
     },
     {
       "id": "nogeyama-51d48b4f8ff1",
@@ -439,7 +519,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/details/12gaido.php",
-      "fetchedAt": "2026-12-09T00:01:41+09:00"
+      "fetchedAt": "2026-12-10T02:31:13+09:00"
     },
     {
       "id": "nogeyama-0c87830d6448",
@@ -479,7 +559,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/details/post-12024.php",
-      "fetchedAt": "2026-12-09T00:01:41+09:00"
+      "fetchedAt": "2026-12-10T02:31:13+09:00"
     },
     {
       "id": "kodomonokuni-de6741281d19",
@@ -520,7 +600,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.kodomonokuni.org/event/event_topics/detail.html?id=87",
-      "fetchedAt": "2026-12-09T00:01:42+09:00"
+      "fetchedAt": "2026-12-10T02:31:13+09:00"
     },
     {
       "id": "kodomonokuni-14ff69e8ae89",
@@ -561,7 +641,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.kodomonokuni.org/event/event_topics/detail.html?id=95",
-      "fetchedAt": "2026-12-09T00:01:42+09:00"
+      "fetchedAt": "2026-12-10T02:31:13+09:00"
     },
     {
       "id": "kodomonokuni-19288abed9df",
@@ -602,7 +682,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.kodomonokuni.org/event/event_topics/detail.html?id=94",
-      "fetchedAt": "2026-12-09T00:01:42+09:00"
+      "fetchedAt": "2026-12-10T02:31:13+09:00"
     },
     {
       "id": "kodomonokuni-8141b79301fd",
@@ -643,7 +723,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.kodomonokuni.org/event/event_topics/detail.html?id=60",
-      "fetchedAt": "2026-12-09T00:01:42+09:00"
+      "fetchedAt": "2026-12-10T02:31:13+09:00"
     },
     {
       "id": "kodomonokuni-9d41948ca744",
@@ -684,90 +764,51 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.kodomonokuni.org/event/event_topics/detail.html?id=68",
-      "fetchedAt": "2026-12-09T00:01:42+09:00"
+      "fetchedAt": "2026-12-10T02:31:13+09:00"
     },
     {
-      "id": "yokohama_city-0ef3ebeb1c09",
-      "title": "卓球サロン",
-      "description": "卓球を通して地域での仲間づくり、健康づくりを目的としたサロン 小学生以下は保護者同伴",
+      "id": "yokohama_city-9ed0be46b01b",
+      "title": "Dance Dance Dance",
+      "description": "カッコいいジャズダンス&HipHop 本気でダンスをやってみたい方のためのダンス教室です。",
       "source": {
         "id": "yokohama_city",
         "name": "横浜市 市民利用施設等イベント情報",
         "url": "https://cgi.city.yokohama.lg.jp/common/event2/"
       },
       "venue": {
-        "name": "下永谷地域ケアプラザ",
-        "address": "下永谷地域ケアプラザ",
-        "ward": "港南区",
+        "name": "中本牧コミニュティハウス",
+        "address": "中本牧コミニュティハウス",
+        "ward": "中区",
         "lat": null,
         "lon": null
       },
       "dates": [
         {
-          "start": "2026-12-15T15:00:00+09:00",
-          "end": "2026-12-15T18:00:00+09:00"
+          "start": "2026-12-16T00:00:00+09:00",
+          "end": null
         }
       ],
-      "ageMin": 6,
-      "ageMax": 18,
-      "ageText": "こども・青少年  \n\t\t\t\t\t\t\t\t\t一般  \n\t\t\t\t\t\t\t\t\tシニア",
-      "price": {
-        "type": "free",
-        "amount": 0,
-        "text": "無料"
-      },
-      "indoor": null,
-      "categories": [
-        "体験"
-      ],
-      "registrationRequired": false,
-      "registrationDeadline": null,
-      "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=98554",
-      "fetchedAt": "2026-12-09T00:01:53+09:00"
-    },
-    {
-      "id": "yokohama_city-301c8d0f81d0",
-      "title": "硬筆教室",
-      "description": "小学生から大人の方まで参加できます。鉛筆2B以上の鉛筆を使って硬筆習字の練習します。",
-      "source": {
-        "id": "yokohama_city",
-        "name": "横浜市 市民利用施設等イベント情報",
-        "url": "https://cgi.city.yokohama.lg.jp/common/event2/"
-      },
-      "venue": {
-        "name": "常盤台コミュニティハウス",
-        "address": "常盤台コミュニティハウス",
-        "ward": "保土ケ谷区",
-        "lat": null,
-        "lon": null
-      },
-      "dates": [
-        {
-          "start": "2026-12-15T15:00:00+09:00",
-          "end": "2026-12-15T16:30:00+09:00"
-        }
-      ],
-      "ageMin": 6,
-      "ageMax": 18,
-      "ageText": "こども・青少年  \n\t\t\t\t\t\t\t\t\t一般  \n\t\t\t\t\t\t\t\t\tシニア",
+      "ageMin": 1,
+      "ageMax": 6,
+      "ageText": "乳幼児  \n\t\t\t\t\t\t\t\t\tこども・青少年",
       "price": {
         "type": "paid",
-        "amount": 100,
-        "text": "100円"
+        "amount": 3000,
+        "text": "全4回 3000円"
       },
       "indoor": null,
       "categories": [
         "体験"
       ],
-      "registrationRequired": false,
+      "registrationRequired": true,
       "registrationDeadline": null,
-      "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=106456",
-      "fetchedAt": "2026-12-09T00:01:54+09:00"
+      "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=111699",
+      "fetchedAt": "2026-12-10T02:31:24+09:00"
     },
     {
-      "id": "yokohama_city-6d0948a6fd65",
-      "title": "～部活動応援企画～クラリネット初級レッスン2610",
-      "description": "初めて吹奏楽部に入って楽器がクラリネットになった方、クラリネットを基礎から学び直してみたい方、クラリネットの取り扱い方から演奏の基礎、そしてアンサンブルの基礎をクラリネット演奏家の先生に教えていただきます。",
+      "id": "yokohama_city-950ef4ce5321",
+      "title": "すげたドラム教室2610水曜Kidsクラス",
+      "description": "音楽の楽しみを知り、リズムを身につけます。また音楽の基盤をつくります。",
       "source": {
         "id": "yokohama_city",
         "name": "横浜市 市民利用施設等イベント情報",
@@ -782,26 +823,27 @@
       },
       "dates": [
         {
-          "start": "2026-12-15T18:30:00+09:00",
-          "end": "2026-12-15T19:30:00+09:00"
+          "start": "2026-12-16T00:00:00+09:00",
+          "end": null
         }
       ],
-      "ageMin": 6,
-      "ageMax": 18,
-      "ageText": "クラリネットを持参できる方",
+      "ageMin": 4,
+      "ageMax": 12,
+      "ageText": "4歳～小学生",
       "price": {
         "type": "paid",
-        "amount": 8000,
-        "text": "8,000円(全10回)"
+        "amount": 12000,
+        "text": "12,000円(3ヶ月6回分)"
       },
       "indoor": true,
       "categories": [
+        "音楽",
         "体験"
       ],
       "registrationRequired": true,
       "registrationDeadline": null,
-      "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=111600",
-      "fetchedAt": "2026-12-09T00:01:55+09:00"
+      "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=111259",
+      "fetchedAt": "2026-12-10T02:31:27+09:00"
     },
     {
       "id": "yokohama_city-bcda4c2e1220",
@@ -840,46 +882,46 @@
       "registrationRequired": false,
       "registrationDeadline": null,
       "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=111792",
-      "fetchedAt": "2026-12-09T00:01:56+09:00"
+      "fetchedAt": "2026-12-10T02:31:28+09:00"
     },
     {
-      "id": "yokohama_city-af27d3159c1c",
-      "title": "ひよこカフェ",
-      "description": "保育ボランティア常駐の子育てサロンです。 子育てを共通の話題として、のんびりおしゃべりしませんか? ほっと一息つきに、ちょっとした気分転換に、気軽に遊びに来てください♪ お弁当などの持ち込みもできます。",
+      "id": "yokohama_city-0bf96f807290",
+      "title": "上矢部わくわく塾☆算数・数学",
+      "description": "NPOみんなのまちづくりクラブの学習支援です。元数学の教師により、プリントを使って学習します。問題が解けるようになることで、算数・数学が楽しく好きになるように指導します。",
       "source": {
         "id": "yokohama_city",
         "name": "横浜市 市民利用施設等イベント情報",
         "url": "https://cgi.city.yokohama.lg.jp/common/event2/"
       },
       "venue": {
-        "name": "新杉田地域ケアプラザ",
-        "address": "新杉田地域ケアプラザ",
-        "ward": "磯子区",
+        "name": "上矢部地区センター",
+        "address": "上矢部地区センター",
+        "ward": "戸塚区",
         "lat": null,
         "lon": null
       },
       "dates": [
         {
-          "start": "2027-01-12T11:00:00+09:00",
-          "end": "2027-01-12T14:00:00+09:00"
+          "start": "2026-12-23T00:00:00+09:00",
+          "end": null
         }
       ],
-      "ageMin": 1,
+      "ageMin": 0,
       "ageMax": 6,
-      "ageText": "ママと乳幼児",
+      "ageText": "小学2年生～中学生",
       "price": {
-        "type": "paid",
-        "amount": 100,
-        "text": "大人100円(カフェの飲み物代として)"
+        "type": "free",
+        "amount": 0,
+        "text": "無料"
       },
-      "indoor": null,
+      "indoor": true,
       "categories": [
         "体験"
       ],
-      "registrationRequired": false,
+      "registrationRequired": true,
       "registrationDeadline": null,
-      "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=111350",
-      "fetchedAt": "2026-12-09T00:01:57+09:00"
+      "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=108562",
+      "fetchedAt": "2026-12-10T02:31:33+09:00"
     },
     {
       "id": "yokohama_city-058222aeaefd",
@@ -918,7 +960,7 @@
       "registrationRequired": true,
       "registrationDeadline": null,
       "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=109405",
-      "fetchedAt": "2026-12-09T00:02:03+09:00"
+      "fetchedAt": "2026-12-10T02:31:35+09:00"
     },
     {
       "id": "yokohama_city-2fa78ca532de",
@@ -957,7 +999,7 @@
       "registrationRequired": false,
       "registrationDeadline": null,
       "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=109301",
-      "fetchedAt": "2026-12-09T00:02:04+09:00"
+      "fetchedAt": "2026-12-10T02:31:35+09:00"
     },
     {
       "id": "yokohama_city-323430b153c9",
@@ -996,7 +1038,7 @@
       "registrationRequired": false,
       "registrationDeadline": null,
       "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=83472",
-      "fetchedAt": "2026-12-09T00:02:05+09:00"
+      "fetchedAt": "2026-12-10T02:31:36+09:00"
     },
     {
       "id": "yokohama_city-4c14130a5595",
@@ -1035,7 +1077,7 @@
       "registrationRequired": false,
       "registrationDeadline": null,
       "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=110687",
-      "fetchedAt": "2026-12-09T00:02:09+09:00"
+      "fetchedAt": "2026-12-10T02:31:40+09:00"
     },
     {
       "id": "yokohama_city-21531507a2c0",
@@ -1074,67 +1116,66 @@
       "registrationRequired": true,
       "registrationDeadline": null,
       "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=103887",
-      "fetchedAt": "2026-12-09T00:02:09+09:00"
+      "fetchedAt": "2026-12-10T02:31:40+09:00"
     },
     {
-      "id": "yokohama_city-4333ebcb7681",
-      "title": "こどもスポーツ教室(全10回)",
-      "description": "小学校低学年(1～3年生)を対象に縄跳び、マット運動、跳び箱、鉄棒等を行います。 講師:佐藤義宗さん、稲垣惠子さん(特定非営利活動法人 カンガルークラブ)",
+      "id": "yokohama_city-0ef3ebeb1c09",
+      "title": "卓球サロン",
+      "description": "卓球を通して地域での仲間づくり、健康づくりを目的としたサロン 小学生以下は保護者同伴",
       "source": {
         "id": "yokohama_city",
         "name": "横浜市 市民利用施設等イベント情報",
         "url": "https://cgi.city.yokohama.lg.jp/common/event2/"
       },
       "venue": {
-        "name": "根岸地区センター",
-        "address": "根岸地区センター",
+        "name": "下永谷地域ケアプラザ",
+        "address": "下永谷地域ケアプラザ",
         "ward": null,
         "lat": null,
         "lon": null
       },
       "dates": [
         {
-          "start": "2027-01-07T00:00:00+09:00",
-          "end": null
+          "start": "2026-12-15T15:00:00+09:00",
+          "end": "2026-12-15T18:00:00+09:00"
         }
       ],
       "ageMin": 6,
-      "ageMax": 8,
-      "ageText": "小学校低学年(1～3年生)",
+      "ageMax": 18,
+      "ageText": "こども・青少年  \n\t\t\t\t\t\t\t\t\t一般  \n\t\t\t\t\t\t\t\t\tシニア",
       "price": {
-        "type": "paid",
-        "amount": 6000,
-        "text": "6,000円"
+        "type": "free",
+        "amount": 0,
+        "text": "無料"
       },
-      "indoor": true,
+      "indoor": null,
       "categories": [
-        "体験",
-        "スポーツ"
+        "体験"
       ],
-      "registrationRequired": true,
+      "registrationRequired": false,
       "registrationDeadline": null,
-      "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=112396",
-      "fetchedAt": "2026-12-09T00:02:11+09:00"
+      "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=98554",
+      "fetchedAt": "2026-12-10T02:31:41+09:00"
     },
     {
-      "id": "yokohama_city-31edf5ede69a",
-      "title": "親子で体操2～3歳クラス(全10回)",
-      "description": "幼児と保護者一緒に体操をします。お友達を作りましょう! ★講師 岡本美佳さん(NHKテレビ・ラジオ体操指導者)",
+      "id": "yokohama_city-2b7c6a1679a0",
+      "title": "おひざの上のお話会",
+      "description": "乳幼児、幼児とその保護者を対象に、絵本の読み聞かせや紙芝居、歌などを行う。",
       "source": {
         "id": "yokohama_city",
         "name": "横浜市 市民利用施設等イベント情報",
         "url": "https://cgi.city.yokohama.lg.jp/common/event2/"
       },
       "venue": {
-        "name": "根岸地区センター",
-        "address": "根岸地区センター",
+        "name": "釜利谷地区センター",
+        "address": "釜利谷地区センター",
         "ward": null,
         "lat": null,
         "lon": null
       },
       "dates": [
         {
-          "start": "2027-01-07T00:00:00+09:00",
+          "start": "2028-03-06T00:00:00+09:00",
           "end": null
         }
       ],
@@ -1142,44 +1183,45 @@
       "ageMax": 6,
       "ageText": "乳幼児  \n\t\t\t\t\t\t\t\t\t一般",
       "price": {
-        "type": "paid",
-        "amount": 6000,
-        "text": "6,000円"
+        "type": "free",
+        "amount": 0,
+        "text": "無料"
       },
       "indoor": true,
       "categories": [
-        "スポーツ"
+        "読み聞かせ",
+        "音楽"
       ],
-      "registrationRequired": true,
+      "registrationRequired": false,
       "registrationDeadline": null,
-      "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=112394",
-      "fetchedAt": "2026-12-09T00:02:12+09:00"
+      "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=112421",
+      "fetchedAt": "2026-12-10T02:31:42+09:00"
     },
     {
-      "id": "yokohama_city-b48a173047e1",
-      "title": "フィリアホール×横浜市民施設協会青葉区コンサートキャラバン",
-      "description": "【出演者】藤井玲南(ソプラノ)斎藤龍(ピアノ) ※こちらのコンサートにご参加された皆さまを2月26日(金)にフィリアホールで開催されるスペシャルコンサートにご招待!",
+      "id": "yokohama_city-c1edbc7749d7",
+      "title": "おひざの上のお話会",
+      "description": "乳幼児、幼児とその保護者を対象に、絵本の読み聞かせや紙芝居、歌などを行う。",
       "source": {
         "id": "yokohama_city",
         "name": "横浜市 市民利用施設等イベント情報",
         "url": "https://cgi.city.yokohama.lg.jp/common/event2/"
       },
       "venue": {
-        "name": "山内地区センター",
-        "address": "山内地区センター",
+        "name": "釜利谷地区センター",
+        "address": "釜利谷地区センター",
         "ward": null,
         "lat": null,
         "lon": null
       },
       "dates": [
         {
-          "start": "2027-01-17T00:00:00+09:00",
+          "start": "2028-02-07T00:00:00+09:00",
           "end": null
         }
       ],
-      "ageMin": 6,
-      "ageMax": 18,
-      "ageText": "こども・青少年  \n\t\t\t\t\t\t\t\t\t一般  \n\t\t\t\t\t\t\t\t\tシニア",
+      "ageMin": 1,
+      "ageMax": 6,
+      "ageText": "乳幼児  \n\t\t\t\t\t\t\t\t\t一般",
       "price": {
         "type": "free",
         "amount": 0,
@@ -1187,365 +1229,452 @@
       },
       "indoor": true,
       "categories": [
+        "読み聞かせ",
         "音楽"
       ],
-      "registrationRequired": true,
+      "registrationRequired": false,
       "registrationDeadline": null,
-      "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=112348",
-      "fetchedAt": "2026-12-09T00:02:12+09:00"
+      "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=112420",
+      "fetchedAt": "2026-12-10T02:31:43+09:00"
     },
     {
-      "id": "yokohama_city-226598cf73a9",
-      "title": "琴・三絃・尺八コンサート～和楽器の玉手箱～",
-      "description": "本格的な和楽器の演奏会を聴いてみませんか? (1)コンサートのみ (2)コンサート&和楽器の体験(演奏会終了後に30分の体験会) どちらかをお選びいただけます。",
+      "id": "yokohama_city-1c2600865826",
+      "title": "おひざの上のお話会",
+      "description": "乳幼児、幼児とその保護者を対象に、絵本の読み聞かせや紙芝居、歌などを行う。",
       "source": {
         "id": "yokohama_city",
         "name": "横浜市 市民利用施設等イベント情報",
         "url": "https://cgi.city.yokohama.lg.jp/common/event2/"
       },
       "venue": {
-        "name": "山内地区センター",
-        "address": "山内地区センター",
+        "name": "釜利谷地区センター",
+        "address": "釜利谷地区センター",
         "ward": null,
         "lat": null,
         "lon": null
       },
       "dates": [
         {
-          "start": "2027-02-14T00:00:00+09:00",
+          "start": "2028-01-10T00:00:00+09:00",
           "end": null
         }
       ],
-      "ageMin": 6,
-      "ageMax": 18,
-      "ageText": "こども・青少年  \n\t\t\t\t\t\t\t\t\t一般  \n\t\t\t\t\t\t\t\t\tシニア",
-      "price": {
-        "type": "paid",
-        "amount": 500,
-        "text": "500円"
-      },
-      "indoor": true,
-      "categories": [
-        "音楽",
-        "体験"
-      ],
-      "registrationRequired": true,
-      "registrationDeadline": null,
-      "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=112368",
-      "fetchedAt": "2026-12-09T00:02:14+09:00"
-    },
-    {
-      "id": "yokohama_city-b5dda44b6e40",
-      "title": "森内杯将棋大会",
-      "description": "日頃の練習の成果をためしてみましょう。 小学生の部32人・中学生以上の部32人での対戦。",
-      "source": {
-        "id": "yokohama_city",
-        "name": "横浜市 市民利用施設等イベント情報",
-        "url": "https://cgi.city.yokohama.lg.jp/common/event2/"
-      },
-      "venue": {
-        "name": "山内地区センター",
-        "address": "山内地区センター",
-        "ward": null,
-        "lat": null,
-        "lon": null
-      },
-      "dates": [
-        {
-          "start": "2027-01-24T00:00:00+09:00",
-          "end": null
-        }
-      ],
-      "ageMin": 6,
-      "ageMax": 18,
-      "ageText": "こども・青少年  \n\t\t\t\t\t\t\t\t\t一般  \n\t\t\t\t\t\t\t\t\tシニア",
-      "price": {
-        "type": "paid",
-        "amount": 500,
-        "text": "500円"
-      },
-      "indoor": true,
-      "categories": [
-        "自然"
-      ],
-      "registrationRequired": true,
-      "registrationDeadline": null,
-      "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=112350",
-      "fetchedAt": "2026-12-09T00:02:15+09:00"
-    },
-    {
-      "id": "yokohama_city-edfb08834076",
-      "title": "午後の音楽会 第197回 プレミアムコンサート 大萩康司 ギター・リサイタル",
-      "description": "月に一度、特別な時間をお届けする「午後の音楽会」シリーズ。 平日の午後に、いつもより少しだけおしゃれをして、コンサートに出かけてみませんか? クラシックギターのマスターピースから愛すべき小品まで、ギターの音色をお楽しみいただけるひととき 【出演】 大萩康司(ギター) 20世紀の作曲家たちが残した音の色彩 M.ラヴェル(没後90年) F.モンポウ(没後40年) H.ヴィラ=ロボス(生誕140年) G",
-      "source": {
-        "id": "yokohama_city",
-        "name": "横浜市 市民利用施設等イベント情報",
-        "url": "https://cgi.city.yokohama.lg.jp/common/event2/"
-      },
-      "venue": {
-        "name": "栄区民文化センター リリス",
-        "address": "栄区民文化センター リリス",
-        "ward": null,
-        "lat": null,
-        "lon": null
-      },
-      "dates": [
-        {
-          "start": "2027-03-17T00:00:00+09:00",
-          "end": null
-        }
-      ],
-      "ageMin": 6,
-      "ageMax": 18,
-      "ageText": "こども・青少年  \n\t\t\t\t\t\t\t\t\t一般  \n\t\t\t\t\t\t\t\t\tシニア",
-      "price": {
-        "type": "paid",
-        "amount": 2500,
-        "text": "2,500円(全席指定)"
-      },
-      "indoor": true,
-      "categories": [
-        "音楽"
-      ],
-      "registrationRequired": true,
-      "registrationDeadline": null,
-      "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=112307",
-      "fetchedAt": "2026-12-09T00:02:15+09:00"
-    },
-    {
-      "id": "yokohama_city-39723c8e53ce",
-      "title": "Christmas Concert 山下伶クロマチックハーモニカ",
-      "description": "今年メジャーデビュー10周年を迎えたクロマチックハーモニカ奏者・山下伶による2018年以来のステージ。 プログラムを彩るのは、クラシックからポピュラーまで、誰もが耳にしてきた名曲の数々。 ときに歌うように、ときに技巧を凝らし、クロマチックハーモニカの透き通る音色をお届けいたします。 【出演】 山下伶(クロマチックハーモニカ) 森丘ヒロキ(ピアノ) 岡田治郎(ベース) 岡本健太(パーカッション) 【",
-      "source": {
-        "id": "yokohama_city",
-        "name": "横浜市 市民利用施設等イベント情報",
-        "url": "https://cgi.city.yokohama.lg.jp/common/event2/"
-      },
-      "venue": {
-        "name": "鶴見区民文化センター サルビアホール",
-        "address": "4階 ホール",
-        "ward": null,
-        "lat": null,
-        "lon": null
-      },
-      "dates": [
-        {
-          "start": "2026-12-13T00:00:00+09:00",
-          "end": null
-        }
-      ],
-      "ageMin": 6,
-      "ageMax": 18,
-      "ageText": "こども・青少年  \n\t\t\t\t\t\t\t\t\t一般  \n\t\t\t\t\t\t\t\t\tシニア",
+      "ageMin": 1,
+      "ageMax": 6,
+      "ageText": "乳幼児  \n\t\t\t\t\t\t\t\t\t一般",
       "price": {
         "type": "free",
         "amount": 0,
         "text": "無料"
       },
-      "indoor": false,
+      "indoor": true,
       "categories": [
-        "音楽",
-        "自然"
+        "読み聞かせ",
+        "音楽"
+      ],
+      "registrationRequired": false,
+      "registrationDeadline": null,
+      "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=112419",
+      "fetchedAt": "2026-12-10T02:31:43+09:00"
+    },
+    {
+      "id": "yokohama_city-b66bdbd530ab",
+      "title": "おひざの上のお話会",
+      "description": "乳幼児、幼児とその保護者を対象に、絵本の読み聞かせや紙芝居、歌などを行う。",
+      "source": {
+        "id": "yokohama_city",
+        "name": "横浜市 市民利用施設等イベント情報",
+        "url": "https://cgi.city.yokohama.lg.jp/common/event2/"
+      },
+      "venue": {
+        "name": "釜利谷地区センター",
+        "address": "釜利谷地区センター",
+        "ward": null,
+        "lat": null,
+        "lon": null
+      },
+      "dates": [
+        {
+          "start": "2027-12-06T00:00:00+09:00",
+          "end": null
+        }
+      ],
+      "ageMin": 1,
+      "ageMax": 6,
+      "ageText": "乳幼児  \n\t\t\t\t\t\t\t\t\t一般",
+      "price": {
+        "type": "free",
+        "amount": 0,
+        "text": "無料"
+      },
+      "indoor": true,
+      "categories": [
+        "読み聞かせ",
+        "音楽"
+      ],
+      "registrationRequired": false,
+      "registrationDeadline": null,
+      "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=112418",
+      "fetchedAt": "2026-12-10T02:31:43+09:00"
+    },
+    {
+      "id": "yokohama_city-9b8b4ce802e4",
+      "title": "おひざの上のお話会",
+      "description": "乳幼児、幼児とその保護者を対象に、絵本の読み聞かせや紙芝居、歌などを行う。",
+      "source": {
+        "id": "yokohama_city",
+        "name": "横浜市 市民利用施設等イベント情報",
+        "url": "https://cgi.city.yokohama.lg.jp/common/event2/"
+      },
+      "venue": {
+        "name": "釜利谷地区センター",
+        "address": "釜利谷地区センター",
+        "ward": null,
+        "lat": null,
+        "lon": null
+      },
+      "dates": [
+        {
+          "start": "2027-11-01T00:00:00+09:00",
+          "end": null
+        }
+      ],
+      "ageMin": 1,
+      "ageMax": 6,
+      "ageText": "乳幼児  \n\t\t\t\t\t\t\t\t\t一般",
+      "price": {
+        "type": "free",
+        "amount": 0,
+        "text": "無料"
+      },
+      "indoor": true,
+      "categories": [
+        "読み聞かせ",
+        "音楽"
+      ],
+      "registrationRequired": false,
+      "registrationDeadline": null,
+      "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=112417",
+      "fetchedAt": "2026-12-10T02:31:44+09:00"
+    },
+    {
+      "id": "yokohama_city-4758fdc4ef0a",
+      "title": "おひざの上のお話会",
+      "description": "乳幼児、幼児とその保護者を対象に、絵本の読み聞かせや紙芝居、歌などを行う。",
+      "source": {
+        "id": "yokohama_city",
+        "name": "横浜市 市民利用施設等イベント情報",
+        "url": "https://cgi.city.yokohama.lg.jp/common/event2/"
+      },
+      "venue": {
+        "name": "釜利谷地区センター",
+        "address": "釜利谷地区センター",
+        "ward": null,
+        "lat": null,
+        "lon": null
+      },
+      "dates": [
+        {
+          "start": "2027-10-04T00:00:00+09:00",
+          "end": null
+        }
+      ],
+      "ageMin": 1,
+      "ageMax": 6,
+      "ageText": "乳幼児  \n\t\t\t\t\t\t\t\t\t一般",
+      "price": {
+        "type": "free",
+        "amount": 0,
+        "text": "無料"
+      },
+      "indoor": true,
+      "categories": [
+        "読み聞かせ",
+        "音楽"
+      ],
+      "registrationRequired": false,
+      "registrationDeadline": null,
+      "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=112416",
+      "fetchedAt": "2026-12-10T02:31:44+09:00"
+    },
+    {
+      "id": "yokohama_city-50a2b10de49e",
+      "title": "おひざの上のお話会",
+      "description": "乳幼児、幼児とその保護者を対象に、絵本の読み聞かせや紙芝居、歌などを行う。",
+      "source": {
+        "id": "yokohama_city",
+        "name": "横浜市 市民利用施設等イベント情報",
+        "url": "https://cgi.city.yokohama.lg.jp/common/event2/"
+      },
+      "venue": {
+        "name": "釜利谷地区センター",
+        "address": "釜利谷地区センター",
+        "ward": null,
+        "lat": null,
+        "lon": null
+      },
+      "dates": [
+        {
+          "start": "2027-09-06T00:00:00+09:00",
+          "end": null
+        }
+      ],
+      "ageMin": 1,
+      "ageMax": 6,
+      "ageText": "乳幼児  \n\t\t\t\t\t\t\t\t\t一般",
+      "price": {
+        "type": "free",
+        "amount": 0,
+        "text": "無料"
+      },
+      "indoor": true,
+      "categories": [
+        "読み聞かせ",
+        "音楽"
+      ],
+      "registrationRequired": false,
+      "registrationDeadline": null,
+      "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=112415",
+      "fetchedAt": "2026-12-10T02:31:45+09:00"
+    },
+    {
+      "id": "yokohama_city-8d982c224764",
+      "title": "おひざの上のお話会",
+      "description": "乳幼児、幼児とその保護者を対象に、絵本の読み聞かせや紙芝居、歌などを行う。",
+      "source": {
+        "id": "yokohama_city",
+        "name": "横浜市 市民利用施設等イベント情報",
+        "url": "https://cgi.city.yokohama.lg.jp/common/event2/"
+      },
+      "venue": {
+        "name": "釜利谷地区センター",
+        "address": "釜利谷地区センター",
+        "ward": null,
+        "lat": null,
+        "lon": null
+      },
+      "dates": [
+        {
+          "start": "2027-08-02T00:00:00+09:00",
+          "end": null
+        }
+      ],
+      "ageMin": 1,
+      "ageMax": 6,
+      "ageText": "乳幼児  \n\t\t\t\t\t\t\t\t\t一般",
+      "price": {
+        "type": "free",
+        "amount": 0,
+        "text": "無料"
+      },
+      "indoor": true,
+      "categories": [
+        "読み聞かせ",
+        "音楽"
+      ],
+      "registrationRequired": false,
+      "registrationDeadline": null,
+      "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=112414",
+      "fetchedAt": "2026-12-10T02:31:45+09:00"
+    },
+    {
+      "id": "yokohama_city-b2df903249f2",
+      "title": "おひざの上のお話会",
+      "description": "乳幼児、幼児とその保護者を対象に、絵本の読み聞かせや紙芝居、歌などを行う。",
+      "source": {
+        "id": "yokohama_city",
+        "name": "横浜市 市民利用施設等イベント情報",
+        "url": "https://cgi.city.yokohama.lg.jp/common/event2/"
+      },
+      "venue": {
+        "name": "釜利谷地区センター",
+        "address": "釜利谷地区センター",
+        "ward": null,
+        "lat": null,
+        "lon": null
+      },
+      "dates": [
+        {
+          "start": "2027-07-05T00:00:00+09:00",
+          "end": null
+        }
+      ],
+      "ageMin": 1,
+      "ageMax": 6,
+      "ageText": "乳幼児  \n\t\t\t\t\t\t\t\t\t一般",
+      "price": {
+        "type": "free",
+        "amount": 0,
+        "text": "無料"
+      },
+      "indoor": true,
+      "categories": [
+        "読み聞かせ",
+        "音楽"
+      ],
+      "registrationRequired": false,
+      "registrationDeadline": null,
+      "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=112413",
+      "fetchedAt": "2026-12-10T02:31:45+09:00"
+    },
+    {
+      "id": "yokohama_city-091189b064af",
+      "title": "おひざの上のお話会",
+      "description": "乳幼児、幼児とその保護者を対象に、絵本の読み聞かせや紙芝居、歌などを行う。",
+      "source": {
+        "id": "yokohama_city",
+        "name": "横浜市 市民利用施設等イベント情報",
+        "url": "https://cgi.city.yokohama.lg.jp/common/event2/"
+      },
+      "venue": {
+        "name": "釜利谷地区センター",
+        "address": "釜利谷地区センター",
+        "ward": null,
+        "lat": null,
+        "lon": null
+      },
+      "dates": [
+        {
+          "start": "2027-06-07T00:00:00+09:00",
+          "end": null
+        }
+      ],
+      "ageMin": 1,
+      "ageMax": 6,
+      "ageText": "乳幼児  \n\t\t\t\t\t\t\t\t\t一般",
+      "price": {
+        "type": "free",
+        "amount": 0,
+        "text": "無料"
+      },
+      "indoor": true,
+      "categories": [
+        "読み聞かせ",
+        "音楽"
+      ],
+      "registrationRequired": false,
+      "registrationDeadline": null,
+      "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=112412",
+      "fetchedAt": "2026-12-10T02:31:46+09:00"
+    },
+    {
+      "id": "yokohama_city-fc73dcc1825b",
+      "title": "おひざの上のお話会",
+      "description": "乳幼児、幼児とその保護者を対象に、絵本の読み聞かせや紙芝居、歌などを行う。",
+      "source": {
+        "id": "yokohama_city",
+        "name": "横浜市 市民利用施設等イベント情報",
+        "url": "https://cgi.city.yokohama.lg.jp/common/event2/"
+      },
+      "venue": {
+        "name": "釜利谷地区センター",
+        "address": "釜利谷地区センター",
+        "ward": null,
+        "lat": null,
+        "lon": null
+      },
+      "dates": [
+        {
+          "start": "2027-05-03T00:00:00+09:00",
+          "end": null
+        }
+      ],
+      "ageMin": 1,
+      "ageMax": 6,
+      "ageText": "乳幼児  \n\t\t\t\t\t\t\t\t\t一般",
+      "price": {
+        "type": "free",
+        "amount": 0,
+        "text": "無料"
+      },
+      "indoor": true,
+      "categories": [
+        "読み聞かせ",
+        "音楽"
+      ],
+      "registrationRequired": false,
+      "registrationDeadline": null,
+      "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=112411",
+      "fetchedAt": "2026-12-10T02:31:46+09:00"
+    },
+    {
+      "id": "yokohama_city-0102a0951c05",
+      "title": "おひざの上のお話会",
+      "description": "乳幼児、幼児とその保護者を対象に、絵本の読み聞かせや紙芝居、歌などを行う。",
+      "source": {
+        "id": "yokohama_city",
+        "name": "横浜市 市民利用施設等イベント情報",
+        "url": "https://cgi.city.yokohama.lg.jp/common/event2/"
+      },
+      "venue": {
+        "name": "釜利谷地区センター",
+        "address": "釜利谷地区センター",
+        "ward": null,
+        "lat": null,
+        "lon": null
+      },
+      "dates": [
+        {
+          "start": "2027-04-05T00:00:00+09:00",
+          "end": null
+        }
+      ],
+      "ageMin": 1,
+      "ageMax": 6,
+      "ageText": "乳幼児  \n\t\t\t\t\t\t\t\t\t一般",
+      "price": {
+        "type": "free",
+        "amount": 0,
+        "text": "無料"
+      },
+      "indoor": true,
+      "categories": [
+        "読み聞かせ",
+        "音楽"
+      ],
+      "registrationRequired": false,
+      "registrationDeadline": null,
+      "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=112410",
+      "fetchedAt": "2026-12-10T02:31:46+09:00"
+    },
+    {
+      "id": "yokohama_city-67b30ae188ef",
+      "title": "野菜をたっぷりとりましょう",
+      "description": "簡単、便利、美味しい野菜のチョイ足しレシピ (1)はんぺんとミックスベジタブルのカラフル焼き(2)レンジで簡単★かぼちゃとチーズ(3)ブロッコリー入りマッシュポテト",
+      "source": {
+        "id": "yokohama_city",
+        "name": "横浜市 市民利用施設等イベント情報",
+        "url": "https://cgi.city.yokohama.lg.jp/common/event2/"
+      },
+      "venue": {
+        "name": "杉田地区センター",
+        "address": "杉田地区センター",
+        "ward": null,
+        "lat": null,
+        "lon": null
+      },
+      "dates": [
+        {
+          "start": "2027-02-06T00:00:00+09:00",
+          "end": null
+        }
+      ],
+      "ageMin": 6,
+      "ageMax": 18,
+      "ageText": "小学生は保護者同伴",
+      "price": {
+        "type": "free",
+        "amount": 0,
+        "text": "無料"
+      },
+      "indoor": true,
+      "categories": [
+        "体験"
       ],
       "registrationRequired": true,
       "registrationDeadline": null,
-      "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=112335",
-      "fetchedAt": "2026-12-09T00:02:16+09:00"
-    },
-    {
-      "id": "yokohama_city-0140f159bf47",
-      "title": "押し花装飾",
-      "description": "決定次第記載します。",
-      "source": {
-        "id": "yokohama_city",
-        "name": "横浜市 市民利用施設等イベント情報",
-        "url": "https://cgi.city.yokohama.lg.jp/common/event2/"
-      },
-      "venue": {
-        "name": "釜利谷地区センター",
-        "address": "釜利谷地区センター",
-        "ward": null,
-        "lat": null,
-        "lon": null
-      },
-      "dates": [
-        {
-          "start": "2028-02-05T00:00:00+09:00",
-          "end": null
-        }
-      ],
-      "ageMin": 6,
-      "ageMax": 18,
-      "ageText": "小学生から成人対象",
-      "price": {
-        "type": "varies",
-        "amount": null,
-        "text": "決定次第記載します。"
-      },
-      "indoor": true,
-      "categories": [
-        "体験"
-      ],
-      "registrationRequired": null,
-      "registrationDeadline": null,
-      "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=112331",
-      "fetchedAt": "2026-12-09T00:02:16+09:00"
-    },
-    {
-      "id": "yokohama_city-9771f1dac156",
-      "title": "押し花装飾",
-      "description": "決定次第記載します。",
-      "source": {
-        "id": "yokohama_city",
-        "name": "横浜市 市民利用施設等イベント情報",
-        "url": "https://cgi.city.yokohama.lg.jp/common/event2/"
-      },
-      "venue": {
-        "name": "釜利谷地区センター",
-        "address": "釜利谷地区センター",
-        "ward": null,
-        "lat": null,
-        "lon": null
-      },
-      "dates": [
-        {
-          "start": "2027-10-02T00:00:00+09:00",
-          "end": null
-        }
-      ],
-      "ageMin": 6,
-      "ageMax": 18,
-      "ageText": "小学生から成人対象",
-      "price": {
-        "type": "varies",
-        "amount": null,
-        "text": "決定次第記載します。"
-      },
-      "indoor": true,
-      "categories": [
-        "体験"
-      ],
-      "registrationRequired": null,
-      "registrationDeadline": null,
-      "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=112330",
-      "fetchedAt": "2026-12-09T00:02:16+09:00"
-    },
-    {
-      "id": "yokohama_city-a96a67eceeb6",
-      "title": "押し花装飾",
-      "description": "決定次第記載します。",
-      "source": {
-        "id": "yokohama_city",
-        "name": "横浜市 市民利用施設等イベント情報",
-        "url": "https://cgi.city.yokohama.lg.jp/common/event2/"
-      },
-      "venue": {
-        "name": "釜利谷地区センター",
-        "address": "釜利谷地区センター",
-        "ward": null,
-        "lat": null,
-        "lon": null
-      },
-      "dates": [
-        {
-          "start": "2027-12-04T00:00:00+09:00",
-          "end": null
-        }
-      ],
-      "ageMin": 6,
-      "ageMax": 18,
-      "ageText": "小学生から成人",
-      "price": {
-        "type": "varies",
-        "amount": null,
-        "text": "決定"
-      },
-      "indoor": true,
-      "categories": [
-        "体験"
-      ],
-      "registrationRequired": null,
-      "registrationDeadline": null,
-      "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=112329",
-      "fetchedAt": "2026-12-09T00:02:17+09:00"
-    },
-    {
-      "id": "yokohama_city-302774cfb128",
-      "title": "押し花装飾",
-      "description": "決定次第記載します",
-      "source": {
-        "id": "yokohama_city",
-        "name": "横浜市 市民利用施設等イベント情報",
-        "url": "https://cgi.city.yokohama.lg.jp/common/event2/"
-      },
-      "venue": {
-        "name": "釜利谷地区センター",
-        "address": "釜利谷地区センター",
-        "ward": null,
-        "lat": null,
-        "lon": null
-      },
-      "dates": [
-        {
-          "start": "2027-08-07T00:00:00+09:00",
-          "end": null
-        }
-      ],
-      "ageMin": 6,
-      "ageMax": 18,
-      "ageText": "小学生から成人まで",
-      "price": {
-        "type": "varies",
-        "amount": null,
-        "text": "決定次第記載します。"
-      },
-      "indoor": true,
-      "categories": [
-        "体験"
-      ],
-      "registrationRequired": null,
-      "registrationDeadline": null,
-      "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=112328",
-      "fetchedAt": "2026-12-09T00:02:17+09:00"
-    },
-    {
-      "id": "yokohama_city-91b3036b272e",
-      "title": "横浜七福神巡り",
-      "description": "港北区にある横浜七福神の数か所を訪ねます。",
-      "source": {
-        "id": "yokohama_city",
-        "name": "横浜市 市民利用施設等イベント情報",
-        "url": "https://cgi.city.yokohama.lg.jp/common/event2/"
-      },
-      "venue": {
-        "name": "中川西地区センター",
-        "address": "中川西地区センター",
-        "ward": null,
-        "lat": null,
-        "lon": null
-      },
-      "dates": [
-        {
-          "start": "2027-01-05T00:00:00+09:00",
-          "end": null
-        }
-      ],
-      "ageMin": 6,
-      "ageMax": 18,
-      "ageText": "約3時間のウォーキングができる方。小学校4年生以下は保護者同伴。",
-      "price": {
-        "type": "paid",
-        "amount": 600,
-        "text": "600円"
-      },
-      "indoor": true,
-      "categories": [
-        "体験"
-      ],
-      "registrationRequired": true,
-      "registrationDeadline": null,
-      "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=108918",
-      "fetchedAt": "2026-12-09T00:02:17+09:00"
+      "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=112259",
+      "fetchedAt": "2026-12-10T02:31:49+09:00"
     },
     {
       "id": "yokohama_museum-3133a6b1d2ae",
@@ -1585,7 +1714,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://yokohama.art.museum/event/fz_20261003/",
-      "fetchedAt": "2026-12-09T00:02:20+09:00"
+      "fetchedAt": "2026-12-10T02:31:52+09:00"
     },
     {
       "id": "yokohama_museum-6b865f6b44c6",
@@ -1625,7 +1754,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://yokohama.art.museum/event/nobi202610-3/",
-      "fetchedAt": "2026-12-09T00:02:20+09:00"
+      "fetchedAt": "2026-12-10T02:31:52+09:00"
     },
     {
       "id": "yokohama_museum-350d9043c80b",
@@ -1665,7 +1794,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://yokohama.art.museum/event/monotype01/",
-      "fetchedAt": "2026-12-09T00:02:20+09:00"
+      "fetchedAt": "2026-12-10T02:31:52+09:00"
     },
     {
       "id": "yokohama_museum-ced56058b9d6",
@@ -1705,7 +1834,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://yokohama.art.museum/event/concrete/",
-      "fetchedAt": "2026-12-09T00:02:20+09:00"
+      "fetchedAt": "2026-12-10T02:31:52+09:00"
     },
     {
       "id": "hakkeijima-90c4459e6dc0",
@@ -1744,7 +1873,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.seaparadise.co.jp/ps/4527/index_3_3.html",
-      "fetchedAt": "2026-12-09T00:02:21+09:00"
+      "fetchedAt": "2026-12-10T02:31:53+09:00"
     },
     {
       "id": "hakkeijima-e2f6f901ecb5",
@@ -1783,7 +1912,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.seaparadise.co.jp/ps/4527/index_3_3_1.html",
-      "fetchedAt": "2026-12-09T00:02:21+09:00"
+      "fetchedAt": "2026-12-10T02:31:53+09:00"
     },
     {
       "id": "hakkeijima-45d2f6ed7d31",
@@ -1822,7 +1951,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.seaparadise.co.jp/ps/4527/index_3_2_2.html",
-      "fetchedAt": "2026-12-09T00:02:21+09:00"
+      "fetchedAt": "2026-12-10T02:31:53+09:00"
     },
     {
       "id": "hakkeijima-cc75350324a1",
@@ -1861,7 +1990,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.seaparadise.co.jp/ps/4527/index_3_2_2_1.html",
-      "fetchedAt": "2026-12-09T00:02:21+09:00"
+      "fetchedAt": "2026-12-10T02:31:53+09:00"
     },
     {
       "id": "hakkeijima-c158a0026b56",
@@ -1900,7 +2029,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.seaparadise.co.jp/ps/event/dolphinyoga.html",
-      "fetchedAt": "2026-12-09T00:02:21+09:00"
+      "fetchedAt": "2026-12-10T02:31:53+09:00"
     },
     {
       "id": "yokohama_kanko-48e30af6e277",
@@ -1939,7 +2068,7 @@
       "registrationRequired": true,
       "registrationDeadline": null,
       "url": "https://www.city.yokohama.lg.jp/kanko-bunka/kanko-event/eventannai/kyoku-sagasu/shigen/hotel_zoorasia.html",
-      "fetchedAt": "2026-12-09T00:02:24+09:00"
+      "fetchedAt": "2026-12-10T02:31:57+09:00"
     },
     {
       "id": "yokohama_kanko-c1728b80182a",
@@ -1978,7 +2107,7 @@
       "registrationRequired": true,
       "registrationDeadline": null,
       "url": "https://www.city.yokohama.lg.jp/kanko-bunka/kanko-event/eventannai/kyoku-sagasu/kyoiku/R8ijimeboushi_forum.html",
-      "fetchedAt": "2026-12-09T00:02:25+09:00"
+      "fetchedAt": "2026-12-10T02:31:57+09:00"
     },
     {
       "id": "yokohama_kanko-c453b17c166c",
@@ -2017,7 +2146,7 @@
       "registrationRequired": true,
       "registrationDeadline": null,
       "url": "https://www.city.yokohama.lg.jp/kanko-bunka/kanko-event/eventannai/kyoku-sagasu/kenchiku/kengakukai2.html",
-      "fetchedAt": "2026-12-09T00:02:25+09:00"
+      "fetchedAt": "2026-12-10T02:31:57+09:00"
     }
   ]
 }
