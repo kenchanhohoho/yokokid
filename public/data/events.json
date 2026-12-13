@@ -1,6 +1,46 @@
 {
-  "generatedAt": "2026-12-13T04:08:26+09:00",
+  "generatedAt": "2026-12-14T03:42:05+09:00",
   "events": [
+    {
+      "id": "zoorasia-d27a5de7e421",
+      "title": "映画「ジュマンジ／オープンワールド」コラボイベント「クイズラリー in ズーラシア」実施について",
+      "description": "よこはま動物園ズーラシアのイベント。",
+      "source": {
+        "id": "zoorasia",
+        "name": "よこはま動物園ズーラシア",
+        "url": "https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/event/"
+      },
+      "venue": {
+        "name": "よこはま動物園ズーラシア",
+        "address": "横浜市旭区上白根町1175-1",
+        "ward": "旭区",
+        "lat": 35.5046,
+        "lon": 139.5188
+      },
+      "dates": [
+        {
+          "start": "2026-12-16T00:00:00+09:00",
+          "end": "2027-01-11T00:00:00+09:00"
+        }
+      ],
+      "ageMin": 0,
+      "ageMax": 99,
+      "ageText": "どなたでも",
+      "price": {
+        "type": "paid",
+        "amount": null,
+        "text": "入園料が必要(詳細は公式ページ)"
+      },
+      "indoor": false,
+      "categories": [
+        "自然",
+        "体験"
+      ],
+      "registrationRequired": null,
+      "registrationDeadline": null,
+      "url": "https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/details/2026/-20261203.php",
+      "fetchedAt": "2026-12-14T03:41:18+09:00"
+    },
     {
       "id": "zoorasia-0d62c806073a",
       "title": "ズーラシアでお正月",
@@ -39,7 +79,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/details/2026/post-559035.php",
-      "fetchedAt": "2026-12-13T04:07:41+09:00"
+      "fetchedAt": "2026-12-14T03:41:18+09:00"
     },
     {
       "id": "zoorasia-bbaab3375050",
@@ -79,7 +119,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/details/2026/post-559027.php",
-      "fetchedAt": "2026-12-13T04:07:41+09:00"
+      "fetchedAt": "2026-12-14T03:41:18+09:00"
     },
     {
       "id": "zoorasia-cdb87352f740",
@@ -119,7 +159,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/details/2026/1219.php",
-      "fetchedAt": "2026-12-13T04:07:41+09:00"
+      "fetchedAt": "2026-12-14T03:41:18+09:00"
     },
     {
       "id": "zoorasia-b938341a3129",
@@ -159,7 +199,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/details/2026/post-559002.php",
-      "fetchedAt": "2026-12-13T04:07:41+09:00"
+      "fetchedAt": "2026-12-14T03:41:18+09:00"
     },
     {
       "id": "zoorasia-def654645c0f",
@@ -199,7 +239,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/details/2026/post-558997.php",
-      "fetchedAt": "2026-12-13T04:07:41+09:00"
+      "fetchedAt": "2026-12-14T03:41:18+09:00"
     },
     {
       "id": "zoorasia-256c345f5987",
@@ -239,7 +279,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/details/2026/post-558996.php",
-      "fetchedAt": "2026-12-13T04:07:41+09:00"
+      "fetchedAt": "2026-12-14T03:41:18+09:00"
     },
     {
       "id": "zoorasia-32ea6b26ef1c",
@@ -279,7 +319,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/details/2026/post-558970.php",
-      "fetchedAt": "2026-12-13T04:07:41+09:00"
+      "fetchedAt": "2026-12-14T03:41:18+09:00"
     },
     {
       "id": "zoorasia-7ebac1e336c8",
@@ -319,7 +359,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/details/2026/english.php",
-      "fetchedAt": "2026-12-13T04:07:41+09:00"
+      "fetchedAt": "2026-12-14T03:41:18+09:00"
     },
     {
       "id": "zoorasia-b9c67a6e9491",
@@ -359,7 +399,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/details/2026/post-558716.php",
-      "fetchedAt": "2026-12-13T04:07:41+09:00"
+      "fetchedAt": "2026-12-14T03:41:18+09:00"
     },
     {
       "id": "nogeyama-16cbce38784c",
@@ -399,7 +439,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/details/post-12-Keychain.php",
-      "fetchedAt": "2026-12-13T04:07:41+09:00"
+      "fetchedAt": "2026-12-14T03:41:18+09:00"
     },
     {
       "id": "nogeyama-1190051e66d2",
@@ -439,7 +479,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/details/post-12009.php",
-      "fetchedAt": "2026-12-13T04:07:41+09:00"
+      "fetchedAt": "2026-12-14T03:41:18+09:00"
     },
     {
       "id": "nogeyama-3fc6b0b015e1",
@@ -479,7 +519,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/details/post-12045.php",
-      "fetchedAt": "2026-12-13T04:07:41+09:00"
+      "fetchedAt": "2026-12-14T03:41:18+09:00"
     },
     {
       "id": "nogeyama-f90071cfc10f",
@@ -519,7 +559,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/details/post-12034.php",
-      "fetchedAt": "2026-12-13T04:07:41+09:00"
+      "fetchedAt": "2026-12-14T03:41:18+09:00"
     },
     {
       "id": "nogeyama-51d48b4f8ff1",
@@ -559,7 +599,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/details/12gaido.php",
-      "fetchedAt": "2026-12-13T04:07:41+09:00"
+      "fetchedAt": "2026-12-14T03:41:18+09:00"
     },
     {
       "id": "nogeyama-0c87830d6448",
@@ -599,7 +639,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/details/post-12024.php",
-      "fetchedAt": "2026-12-13T04:07:41+09:00"
+      "fetchedAt": "2026-12-14T03:41:18+09:00"
     },
     {
       "id": "kodomonokuni-de6741281d19",
@@ -640,7 +680,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.kodomonokuni.org/event/event_topics/detail.html?id=87",
-      "fetchedAt": "2026-12-13T04:07:42+09:00"
+      "fetchedAt": "2026-12-14T03:41:19+09:00"
     },
     {
       "id": "kodomonokuni-14ff69e8ae89",
@@ -681,7 +721,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.kodomonokuni.org/event/event_topics/detail.html?id=95",
-      "fetchedAt": "2026-12-13T04:07:42+09:00"
+      "fetchedAt": "2026-12-14T03:41:19+09:00"
     },
     {
       "id": "kodomonokuni-19288abed9df",
@@ -722,12 +762,12 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.kodomonokuni.org/event/event_topics/detail.html?id=94",
-      "fetchedAt": "2026-12-13T04:07:42+09:00"
+      "fetchedAt": "2026-12-14T03:41:19+09:00"
     },
     {
-      "id": "kodomonokuni-8141b79301fd",
-      "title": "竹馬・フラフープであそぼう",
-      "description": "竹馬・フラフープ・なわとびなどの遊具を無料で貸し出しします。遊び方がわからない遊具は、...",
+      "id": "kodomonokuni-a958c186d9ff",
+      "title": "【事前予約】大人の自然かんさつ会とお正月リースづくり",
+      "description": "【事前予約制】大人を対象とした自然観察を行います。こどもの国のスタッフと一緒に園内を回...",
       "source": {
         "id": "kodomonokuni",
         "name": "こどもの国",
@@ -742,7 +782,7 @@
       },
       "dates": [
         {
-          "start": "2027-01-16T00:00:00+09:00",
+          "start": "2026-12-14T00:00:00+09:00",
           "end": null
         }
       ],
@@ -762,13 +802,13 @@
       ],
       "registrationRequired": null,
       "registrationDeadline": null,
-      "url": "https://www.kodomonokuni.org/event/event_topics/detail.html?id=60",
-      "fetchedAt": "2026-12-13T04:07:42+09:00"
+      "url": "https://www.kodomonokuni.org/event/event_topics/detail.html?id=275",
+      "fetchedAt": "2026-12-14T03:41:19+09:00"
     },
     {
-      "id": "kodomonokuni-9d41948ca744",
-      "title": "【12/13(日)に延期】フープマン・ユーヤのフラフープ教室",
-      "description": "12/6は雨のため中止し、12/13に延期いたします。 フラフープギネス世界記録®保持者...",
+      "id": "kodomonokuni-229a68810653",
+      "title": "冬の虫さがしかんさつ会",
+      "description": "冬のあいだ、虫たちはどうしているのかな？園内をまわりながらみんなで探してみよう。...",
       "source": {
         "id": "kodomonokuni",
         "name": "こどもの国",
@@ -783,7 +823,7 @@
       },
       "dates": [
         {
-          "start": "2026-12-13T00:00:00+09:00",
+          "start": "2026-12-20T00:00:00+09:00",
           "end": null
         }
       ],
@@ -803,13 +843,13 @@
       ],
       "registrationRequired": null,
       "registrationDeadline": null,
-      "url": "https://www.kodomonokuni.org/event/event_topics/detail.html?id=68",
-      "fetchedAt": "2026-12-13T04:07:42+09:00"
+      "url": "https://www.kodomonokuni.org/event/event_topics/detail.html?id=89",
+      "fetchedAt": "2026-12-14T03:41:19+09:00"
     },
     {
-      "id": "yokohama_city-08b3700e617e",
-      "title": "キッズスペース",
-      "description": "小学生以下のフリースペース 勉強や遊びにケアプラザの部屋を利用できます。 未就学児・障がいのあるお子様も保護者同伴でご利用できます。",
+      "id": "yokohama_city-f52c718038f3",
+      "title": "プラレールのへや",
+      "description": "プラレールをレールをつなげて遊べます。 対象は小学校3年生までのお子さんと、その保護者になります。 広いお部屋です。お父様是非いらっしゃってください。",
       "source": {
         "id": "yokohama_city",
         "name": "横浜市 市民利用施設等イベント情報",
@@ -824,13 +864,13 @@
       },
       "dates": [
         {
-          "start": "2026-12-26T09:00:00+09:00",
-          "end": "2026-12-26T12:30:00+09:00"
+          "start": "2026-12-27T00:00:00+09:00",
+          "end": null
         }
       ],
       "ageMin": 0,
       "ageMax": 6,
-      "ageText": "小学生以下",
+      "ageText": "お子様は小学校3年生まで。必ず保護者同伴でご参加ください。",
       "price": {
         "type": "free",
         "amount": 0,
@@ -842,8 +882,8 @@
       ],
       "registrationRequired": false,
       "registrationDeadline": null,
-      "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=73665",
-      "fetchedAt": "2026-12-13T04:07:55+09:00"
+      "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=86711",
+      "fetchedAt": "2026-12-14T03:41:32+09:00"
     },
     {
       "id": "yokohama_city-058222aeaefd",
@@ -882,7 +922,7 @@
       "registrationRequired": true,
       "registrationDeadline": null,
       "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=109405",
-      "fetchedAt": "2026-12-13T04:08:02+09:00"
+      "fetchedAt": "2026-12-14T03:41:39+09:00"
     },
     {
       "id": "yokohama_city-2fa78ca532de",
@@ -921,7 +961,7 @@
       "registrationRequired": false,
       "registrationDeadline": null,
       "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=109301",
-      "fetchedAt": "2026-12-13T04:08:03+09:00"
+      "fetchedAt": "2026-12-14T03:41:39+09:00"
     },
     {
       "id": "yokohama_city-323430b153c9",
@@ -960,7 +1000,7 @@
       "registrationRequired": false,
       "registrationDeadline": null,
       "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=83472",
-      "fetchedAt": "2026-12-13T04:08:03+09:00"
+      "fetchedAt": "2026-12-14T03:41:40+09:00"
     },
     {
       "id": "yokohama_city-4c14130a5595",
@@ -999,7 +1039,7 @@
       "registrationRequired": false,
       "registrationDeadline": null,
       "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=110687",
-      "fetchedAt": "2026-12-13T04:08:07+09:00"
+      "fetchedAt": "2026-12-14T03:41:44+09:00"
     },
     {
       "id": "yokohama_city-21531507a2c0",
@@ -1038,7 +1078,7 @@
       "registrationRequired": true,
       "registrationDeadline": null,
       "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=103887",
-      "fetchedAt": "2026-12-13T04:08:08+09:00"
+      "fetchedAt": "2026-12-14T03:41:44+09:00"
     },
     {
       "id": "yokohama_city-0ef3ebeb1c09",
@@ -1077,7 +1117,7 @@
       "registrationRequired": false,
       "registrationDeadline": null,
       "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=98554",
-      "fetchedAt": "2026-12-13T04:08:09+09:00"
+      "fetchedAt": "2026-12-14T03:41:46+09:00"
     },
     {
       "id": "yokohama_city-8573f62e1092",
@@ -1116,7 +1156,7 @@
       "registrationRequired": true,
       "registrationDeadline": null,
       "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=112439",
-      "fetchedAt": "2026-12-13T04:08:10+09:00"
+      "fetchedAt": "2026-12-14T03:41:47+09:00"
     },
     {
       "id": "yokohama_city-70d94a15eab1",
@@ -1155,7 +1195,7 @@
       "registrationRequired": true,
       "registrationDeadline": null,
       "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=112441",
-      "fetchedAt": "2026-12-13T04:08:11+09:00"
+      "fetchedAt": "2026-12-14T03:41:48+09:00"
     },
     {
       "id": "yokohama_city-86323c0837f1",
@@ -1194,7 +1234,7 @@
       "registrationRequired": true,
       "registrationDeadline": null,
       "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=112435",
-      "fetchedAt": "2026-12-13T04:08:12+09:00"
+      "fetchedAt": "2026-12-14T03:41:49+09:00"
     },
     {
       "id": "yokohama_city-9de73b464725",
@@ -1233,7 +1273,7 @@
       "registrationRequired": true,
       "registrationDeadline": null,
       "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=112440",
-      "fetchedAt": "2026-12-13T04:08:13+09:00"
+      "fetchedAt": "2026-12-14T03:41:50+09:00"
     },
     {
       "id": "yokohama_city-5a902bb5a0e3",
@@ -1272,7 +1312,7 @@
       "registrationRequired": false,
       "registrationDeadline": null,
       "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=112430",
-      "fetchedAt": "2026-12-13T04:08:14+09:00"
+      "fetchedAt": "2026-12-14T03:41:50+09:00"
     },
     {
       "id": "yokohama_city-7513049ae8cc",
@@ -1311,7 +1351,7 @@
       "registrationRequired": true,
       "registrationDeadline": null,
       "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=112426",
-      "fetchedAt": "2026-12-13T04:08:15+09:00"
+      "fetchedAt": "2026-12-14T03:41:51+09:00"
     },
     {
       "id": "yokohama_city-42af41e8027c",
@@ -1350,7 +1390,7 @@
       "registrationRequired": false,
       "registrationDeadline": null,
       "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=112316",
-      "fetchedAt": "2026-12-13T04:08:16+09:00"
+      "fetchedAt": "2026-12-14T03:41:53+09:00"
     },
     {
       "id": "yokohama_city-a2e21247bd8c",
@@ -1389,7 +1429,7 @@
       "registrationRequired": false,
       "registrationDeadline": null,
       "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=112317",
-      "fetchedAt": "2026-12-13T04:08:17+09:00"
+      "fetchedAt": "2026-12-14T03:41:53+09:00"
     },
     {
       "id": "yokohama_city-bc20e78d1804",
@@ -1428,7 +1468,7 @@
       "registrationRequired": true,
       "registrationDeadline": null,
       "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=112318",
-      "fetchedAt": "2026-12-13T04:08:17+09:00"
+      "fetchedAt": "2026-12-14T03:41:54+09:00"
     },
     {
       "id": "yokohama_museum-3133a6b1d2ae",
@@ -1468,7 +1508,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://yokohama.art.museum/event/fz_20261003/",
-      "fetchedAt": "2026-12-13T04:08:19+09:00"
+      "fetchedAt": "2026-12-14T03:41:55+09:00"
     },
     {
       "id": "yokohama_museum-6b865f6b44c6",
@@ -1508,7 +1548,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://yokohama.art.museum/event/nobi202610-3/",
-      "fetchedAt": "2026-12-13T04:08:19+09:00"
+      "fetchedAt": "2026-12-14T03:41:55+09:00"
     },
     {
       "id": "yokohama_museum-350d9043c80b",
@@ -1548,7 +1588,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://yokohama.art.museum/event/monotype01/",
-      "fetchedAt": "2026-12-13T04:08:19+09:00"
+      "fetchedAt": "2026-12-14T03:41:55+09:00"
     },
     {
       "id": "yokohama_museum-ced56058b9d6",
@@ -1588,7 +1628,202 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://yokohama.art.museum/event/concrete/",
-      "fetchedAt": "2026-12-13T04:08:19+09:00"
+      "fetchedAt": "2026-12-14T03:41:55+09:00"
+    },
+    {
+      "id": "hakkeijima-90c4459e6dc0",
+      "title": "Xmasオーナメント ケースにマスコットを入れてツリーにも飾れるオーナメントです",
+      "description": "12月12日(土)～20日(日)",
+      "source": {
+        "id": "hakkeijima",
+        "name": "横浜・八景島シーパラダイス",
+        "url": "https://www.seaparadise.co.jp/"
+      },
+      "venue": {
+        "name": "横浜・八景島シーパラダイス",
+        "address": "横浜市金沢区八景島",
+        "ward": "金沢区",
+        "lat": 35.3414,
+        "lon": 139.6378
+      },
+      "dates": [
+        {
+          "start": "2026-12-12T00:00:00+09:00",
+          "end": "2026-12-20T00:00:00+09:00"
+        }
+      ],
+      "ageMin": 0,
+      "ageMax": 99,
+      "ageText": "どなたでも",
+      "price": {
+        "type": "paid",
+        "amount": null,
+        "text": "入園料が必要(詳細は公式ページ)"
+      },
+      "indoor": null,
+      "categories": [
+        "体験"
+      ],
+      "registrationRequired": null,
+      "registrationDeadline": null,
+      "url": "https://www.seaparadise.co.jp/ps/4527/index_3_3.html",
+      "fetchedAt": "2026-12-14T03:41:57+09:00"
+    },
+    {
+      "id": "hakkeijima-e2f6f901ecb5",
+      "title": "シーグラスカレンダー シーグラスで来年に向けてカレンダーを作ろう",
+      "description": "12月12日(土)～27日(日)",
+      "source": {
+        "id": "hakkeijima",
+        "name": "横浜・八景島シーパラダイス",
+        "url": "https://www.seaparadise.co.jp/"
+      },
+      "venue": {
+        "name": "横浜・八景島シーパラダイス",
+        "address": "横浜市金沢区八景島",
+        "ward": "金沢区",
+        "lat": 35.3414,
+        "lon": 139.6378
+      },
+      "dates": [
+        {
+          "start": "2026-12-12T00:00:00+09:00",
+          "end": "2026-12-27T00:00:00+09:00"
+        }
+      ],
+      "ageMin": 0,
+      "ageMax": 99,
+      "ageText": "どなたでも",
+      "price": {
+        "type": "paid",
+        "amount": null,
+        "text": "入園料が必要(詳細は公式ページ)"
+      },
+      "indoor": null,
+      "categories": [
+        "体験"
+      ],
+      "registrationRequired": null,
+      "registrationDeadline": null,
+      "url": "https://www.seaparadise.co.jp/ps/4527/index_3_3_1.html",
+      "fetchedAt": "2026-12-14T03:41:57+09:00"
+    },
+    {
+      "id": "hakkeijima-45d2f6ed7d31",
+      "title": "デコフォトフレーム スイートなデコレーションをしてフォトフレームを作ろう",
+      "description": "1月9日(土)～1月31日(日)",
+      "source": {
+        "id": "hakkeijima",
+        "name": "横浜・八景島シーパラダイス",
+        "url": "https://www.seaparadise.co.jp/"
+      },
+      "venue": {
+        "name": "横浜・八景島シーパラダイス",
+        "address": "横浜市金沢区八景島",
+        "ward": "金沢区",
+        "lat": 35.3414,
+        "lon": 139.6378
+      },
+      "dates": [
+        {
+          "start": "2027-01-09T00:00:00+09:00",
+          "end": "2027-01-31T00:00:00+09:00"
+        }
+      ],
+      "ageMin": 0,
+      "ageMax": 99,
+      "ageText": "どなたでも",
+      "price": {
+        "type": "paid",
+        "amount": null,
+        "text": "入園料が必要(詳細は公式ページ)"
+      },
+      "indoor": null,
+      "categories": [
+        "体験"
+      ],
+      "registrationRequired": null,
+      "registrationDeadline": null,
+      "url": "https://www.seaparadise.co.jp/ps/4527/index_3_2_2.html",
+      "fetchedAt": "2026-12-14T03:41:57+09:00"
+    },
+    {
+      "id": "hakkeijima-cc75350324a1",
+      "title": "シーグラスの癒しランプ シーグラスとライトで幻想的なグラスのライトを作ります",
+      "description": "1月9日(土)～1月31日(日)",
+      "source": {
+        "id": "hakkeijima",
+        "name": "横浜・八景島シーパラダイス",
+        "url": "https://www.seaparadise.co.jp/"
+      },
+      "venue": {
+        "name": "横浜・八景島シーパラダイス",
+        "address": "横浜市金沢区八景島",
+        "ward": "金沢区",
+        "lat": 35.3414,
+        "lon": 139.6378
+      },
+      "dates": [
+        {
+          "start": "2027-01-09T00:00:00+09:00",
+          "end": "2027-01-31T00:00:00+09:00"
+        }
+      ],
+      "ageMin": 0,
+      "ageMax": 99,
+      "ageText": "どなたでも",
+      "price": {
+        "type": "paid",
+        "amount": null,
+        "text": "入園料が必要(詳細は公式ページ)"
+      },
+      "indoor": null,
+      "categories": [
+        "体験"
+      ],
+      "registrationRequired": null,
+      "registrationDeadline": null,
+      "url": "https://www.seaparadise.co.jp/ps/4527/index_3_2_2_1.html",
+      "fetchedAt": "2026-12-14T03:41:57+09:00"
+    },
+    {
+      "id": "hakkeijima-c158a0026b56",
+      "title": "YOGA in 八景島 -dolphin fantasy - イルカたちが泳ぐ海に抱かれて身体を伸ばしましょう！ 次回は",
+      "description": "1月16日（土）、2月20日（土）です！",
+      "source": {
+        "id": "hakkeijima",
+        "name": "横浜・八景島シーパラダイス",
+        "url": "https://www.seaparadise.co.jp/"
+      },
+      "venue": {
+        "name": "横浜・八景島シーパラダイス",
+        "address": "横浜市金沢区八景島",
+        "ward": "金沢区",
+        "lat": 35.3414,
+        "lon": 139.6378
+      },
+      "dates": [
+        {
+          "start": "2027-01-16T00:00:00+09:00",
+          "end": null
+        }
+      ],
+      "ageMin": 0,
+      "ageMax": 99,
+      "ageText": "どなたでも",
+      "price": {
+        "type": "paid",
+        "amount": null,
+        "text": "入園料が必要(詳細は公式ページ)"
+      },
+      "indoor": null,
+      "categories": [
+        "体験"
+      ],
+      "registrationRequired": null,
+      "registrationDeadline": null,
+      "url": "https://www.seaparadise.co.jp/ps/event/dolphinyoga.html",
+      "fetchedAt": "2026-12-14T03:41:57+09:00"
     },
     {
       "id": "yokohama_kanko-48e30af6e277",
@@ -1627,7 +1862,7 @@
       "registrationRequired": true,
       "registrationDeadline": null,
       "url": "https://www.city.yokohama.lg.jp/kanko-bunka/kanko-event/eventannai/kyoku-sagasu/shigen/hotel_zoorasia.html",
-      "fetchedAt": "2026-12-13T04:08:23+09:00"
+      "fetchedAt": "2026-12-14T03:42:03+09:00"
     },
     {
       "id": "yokohama_kanko-c1728b80182a",
@@ -1666,7 +1901,7 @@
       "registrationRequired": true,
       "registrationDeadline": null,
       "url": "https://www.city.yokohama.lg.jp/kanko-bunka/kanko-event/eventannai/kyoku-sagasu/kyoiku/R8ijimeboushi_forum.html",
-      "fetchedAt": "2026-12-13T04:08:24+09:00"
+      "fetchedAt": "2026-12-14T03:42:03+09:00"
     },
     {
       "id": "yokohama_kanko-c453b17c166c",
@@ -1705,7 +1940,7 @@
       "registrationRequired": true,
       "registrationDeadline": null,
       "url": "https://www.city.yokohama.lg.jp/kanko-bunka/kanko-event/eventannai/kyoku-sagasu/kenchiku/kengakukai2.html",
-      "fetchedAt": "2026-12-13T04:08:24+09:00"
+      "fetchedAt": "2026-12-14T03:42:04+09:00"
     }
   ]
 }
