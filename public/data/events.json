@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T20:47:22+09:00",
+  "generatedAt": "2027-01-01T21:00:38+09:00",
   "events": [
     {
       "id": "zoorasia-0d62c806073a",
@@ -39,7 +39,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/details/2026/post-559035.php",
-      "fetchedAt": "2026-12-31T20:46:45+09:00"
+      "fetchedAt": "2027-01-01T20:59:52+09:00"
     },
     {
       "id": "zoorasia-97537fc721e5",
@@ -79,7 +79,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/details/2026/post-559029.php",
-      "fetchedAt": "2026-12-31T20:46:45+09:00"
+      "fetchedAt": "2027-01-01T20:59:52+09:00"
     },
     {
       "id": "zoorasia-32ea6b26ef1c",
@@ -99,7 +99,7 @@
       },
       "dates": [
         {
-          "start": "2026-12-04T00:00:00+09:00",
+          "start": "2027-12-04T00:00:00+09:00",
           "end": null
         }
       ],
@@ -119,7 +119,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/details/2026/post-558970.php",
-      "fetchedAt": "2026-12-31T20:46:45+09:00"
+      "fetchedAt": "2027-01-01T20:59:52+09:00"
     },
     {
       "id": "zoorasia-d27a5de7e421",
@@ -139,8 +139,8 @@
       },
       "dates": [
         {
-          "start": "2026-12-16T00:00:00+09:00",
-          "end": "2027-01-11T00:00:00+09:00"
+          "start": "2027-12-16T00:00:00+09:00",
+          "end": "2028-01-11T00:00:00+09:00"
         }
       ],
       "ageMin": 0,
@@ -159,7 +159,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/details/2026/-20261203.php",
-      "fetchedAt": "2026-12-31T20:46:45+09:00"
+      "fetchedAt": "2027-01-01T20:59:52+09:00"
     },
     {
       "id": "zoorasia-b938341a3129",
@@ -179,7 +179,7 @@
       },
       "dates": [
         {
-          "start": "2026-12-05T00:00:00+09:00",
+          "start": "2027-12-05T00:00:00+09:00",
           "end": null
         }
       ],
@@ -199,7 +199,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/details/2026/post-559002.php",
-      "fetchedAt": "2026-12-31T20:46:45+09:00"
+      "fetchedAt": "2027-01-01T20:59:52+09:00"
     },
     {
       "id": "zoorasia-7ebac1e336c8",
@@ -219,8 +219,8 @@
       },
       "dates": [
         {
-          "start": "2026-12-09T00:00:00+09:00",
-          "end": "2027-03-08T00:00:00+09:00"
+          "start": "2027-12-09T00:00:00+09:00",
+          "end": "2028-03-08T00:00:00+09:00"
         }
       ],
       "ageMin": 0,
@@ -239,7 +239,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/details/2026/english.php",
-      "fetchedAt": "2026-12-31T20:46:45+09:00"
+      "fetchedAt": "2027-01-01T20:59:52+09:00"
     },
     {
       "id": "zoorasia-b9c67a6e9491",
@@ -279,7 +279,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/details/2026/post-558716.php",
-      "fetchedAt": "2026-12-31T20:46:45+09:00"
+      "fetchedAt": "2027-01-01T20:59:52+09:00"
     },
     {
       "id": "nogeyama-91468a3012f1",
@@ -319,7 +319,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/details/post-12052.php",
-      "fetchedAt": "2026-12-31T20:46:45+09:00"
+      "fetchedAt": "2027-01-01T20:59:52+09:00"
     },
     {
       "id": "nogeyama-0bd64c0ba2e3",
@@ -359,7 +359,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/details/16-751.php",
-      "fetchedAt": "2026-12-31T20:46:45+09:00"
+      "fetchedAt": "2027-01-01T20:59:52+09:00"
     },
     {
       "id": "nogeyama-1190051e66d2",
@@ -379,8 +379,8 @@
       },
       "dates": [
         {
-          "start": "2026-12-08T00:00:00+09:00",
-          "end": "2027-01-06T00:00:00+09:00"
+          "start": "2027-12-08T00:00:00+09:00",
+          "end": "2028-01-06T00:00:00+09:00"
         }
       ],
       "ageMin": 0,
@@ -399,7 +399,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/details/post-12009.php",
-      "fetchedAt": "2026-12-31T20:46:45+09:00"
+      "fetchedAt": "2027-01-01T20:59:52+09:00"
     },
     {
       "id": "nogeyama-3fc6b0b015e1",
@@ -419,8 +419,8 @@
       },
       "dates": [
         {
-          "start": "2026-12-05T00:00:00+09:00",
-          "end": "2027-01-06T00:00:00+09:00"
+          "start": "2027-12-05T00:00:00+09:00",
+          "end": "2028-01-06T00:00:00+09:00"
         }
       ],
       "ageMin": 0,
@@ -439,7 +439,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/details/post-12045.php",
-      "fetchedAt": "2026-12-31T20:46:45+09:00"
+      "fetchedAt": "2027-01-01T20:59:52+09:00"
     },
     {
       "id": "nogeyama-f90071cfc10f",
@@ -459,8 +459,8 @@
       },
       "dates": [
         {
-          "start": "2026-12-01T00:00:00+09:00",
-          "end": "2027-01-06T00:00:00+09:00"
+          "start": "2027-12-01T00:00:00+09:00",
+          "end": "2028-01-06T00:00:00+09:00"
         }
       ],
       "ageMin": 0,
@@ -479,7 +479,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/details/post-12034.php",
-      "fetchedAt": "2026-12-31T20:46:45+09:00"
+      "fetchedAt": "2027-01-01T20:59:52+09:00"
     },
     {
       "id": "nogeyama-51d48b4f8ff1",
@@ -499,7 +499,7 @@
       },
       "dates": [
         {
-          "start": "2026-12-05T00:00:00+09:00",
+          "start": "2027-12-05T00:00:00+09:00",
           "end": null
         }
       ],
@@ -519,7 +519,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/details/12gaido.php",
-      "fetchedAt": "2026-12-31T20:46:45+09:00"
+      "fetchedAt": "2027-01-01T20:59:52+09:00"
     },
     {
       "id": "nogeyama-0c87830d6448",
@@ -539,7 +539,7 @@
       },
       "dates": [
         {
-          "start": "2026-12-05T00:00:00+09:00",
+          "start": "2027-12-05T00:00:00+09:00",
           "end": null
         }
       ],
@@ -559,7 +559,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/details/post-12024.php",
-      "fetchedAt": "2026-12-31T20:46:45+09:00"
+      "fetchedAt": "2027-01-01T20:59:52+09:00"
     },
     {
       "id": "kodomonokuni-85500974c0e4",
@@ -600,7 +600,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.kodomonokuni.org/event/event_topics/detail.html?id=311",
-      "fetchedAt": "2026-12-31T20:46:46+09:00"
+      "fetchedAt": "2027-01-01T20:59:53+09:00"
     },
     {
       "id": "kodomonokuni-14ff69e8ae89",
@@ -641,7 +641,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.kodomonokuni.org/event/event_topics/detail.html?id=95",
-      "fetchedAt": "2026-12-31T20:46:46+09:00"
+      "fetchedAt": "2027-01-01T20:59:53+09:00"
     },
     {
       "id": "kodomonokuni-19288abed9df",
@@ -682,7 +682,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.kodomonokuni.org/event/event_topics/detail.html?id=94",
-      "fetchedAt": "2026-12-31T20:46:46+09:00"
+      "fetchedAt": "2027-01-01T20:59:53+09:00"
     },
     {
       "id": "kodomonokuni-74c562e82bbb",
@@ -723,7 +723,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.kodomonokuni.org/event/event_topics/detail.html?id=92",
-      "fetchedAt": "2026-12-31T20:46:46+09:00"
+      "fetchedAt": "2027-01-01T20:59:53+09:00"
     },
     {
       "id": "kodomonokuni-306deb8d3aa0",
@@ -764,7 +764,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.kodomonokuni.org/event/event_topics/detail.html?id=101",
-      "fetchedAt": "2026-12-31T20:46:46+09:00"
+      "fetchedAt": "2027-01-01T20:59:53+09:00"
     },
     {
       "id": "yokohama_city-058222aeaefd",
@@ -803,7 +803,7 @@
       "registrationRequired": true,
       "registrationDeadline": null,
       "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=109405",
-      "fetchedAt": "2026-12-31T20:46:58+09:00"
+      "fetchedAt": "2027-01-01T21:00:09+09:00"
     },
     {
       "id": "yokohama_city-2fa78ca532de",
@@ -842,7 +842,7 @@
       "registrationRequired": false,
       "registrationDeadline": null,
       "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=109301",
-      "fetchedAt": "2026-12-31T20:46:59+09:00"
+      "fetchedAt": "2027-01-01T21:00:09+09:00"
     },
     {
       "id": "yokohama_city-323430b153c9",
@@ -881,7 +881,7 @@
       "registrationRequired": false,
       "registrationDeadline": null,
       "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=83472",
-      "fetchedAt": "2026-12-31T20:47:00+09:00"
+      "fetchedAt": "2027-01-01T21:00:10+09:00"
     },
     {
       "id": "yokohama_city-4c14130a5595",
@@ -920,7 +920,7 @@
       "registrationRequired": false,
       "registrationDeadline": null,
       "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=110687",
-      "fetchedAt": "2026-12-31T20:47:03+09:00"
+      "fetchedAt": "2027-01-01T21:00:14+09:00"
     },
     {
       "id": "yokohama_city-21531507a2c0",
@@ -959,7 +959,7 @@
       "registrationRequired": true,
       "registrationDeadline": null,
       "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=103887",
-      "fetchedAt": "2026-12-31T20:47:04+09:00"
+      "fetchedAt": "2027-01-01T21:00:15+09:00"
     },
     {
       "id": "yokohama_city-0ef3ebeb1c09",
@@ -998,7 +998,7 @@
       "registrationRequired": false,
       "registrationDeadline": null,
       "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=98554",
-      "fetchedAt": "2026-12-31T20:47:05+09:00"
+      "fetchedAt": "2027-01-01T21:00:16+09:00"
     },
     {
       "id": "yokohama_city-f7c1ea2c92f0",
@@ -1037,7 +1037,7 @@
       "registrationRequired": false,
       "registrationDeadline": null,
       "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=86316",
-      "fetchedAt": "2026-12-31T20:47:06+09:00"
+      "fetchedAt": "2027-01-01T21:00:18+09:00"
     },
     {
       "id": "yokohama_city-b7b83b0ddedc",
@@ -1076,7 +1076,7 @@
       "registrationRequired": true,
       "registrationDeadline": null,
       "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=111956",
-      "fetchedAt": "2026-12-31T20:47:08+09:00"
+      "fetchedAt": "2027-01-01T21:00:20+09:00"
     },
     {
       "id": "yokohama_city-29c57036ef17",
@@ -1115,7 +1115,7 @@
       "registrationRequired": false,
       "registrationDeadline": null,
       "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=112185",
-      "fetchedAt": "2026-12-31T20:47:08+09:00"
+      "fetchedAt": "2027-01-01T21:00:21+09:00"
     },
     {
       "id": "yokohama_city-a8a9b4c4b8d9",
@@ -1154,7 +1154,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=112612",
-      "fetchedAt": "2026-12-31T20:47:10+09:00"
+      "fetchedAt": "2027-01-01T21:00:23+09:00"
     },
     {
       "id": "yokohama_museum-3133a6b1d2ae",
@@ -1194,7 +1194,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://yokohama.art.museum/event/fz_20261003/",
-      "fetchedAt": "2026-12-31T20:47:15+09:00"
+      "fetchedAt": "2027-01-01T21:00:28+09:00"
     },
     {
       "id": "yokohama_museum-6b865f6b44c6",
@@ -1234,7 +1234,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://yokohama.art.museum/event/nobi202610-3/",
-      "fetchedAt": "2026-12-31T20:47:15+09:00"
+      "fetchedAt": "2027-01-01T21:00:28+09:00"
     },
     {
       "id": "yokohama_museum-350d9043c80b",
@@ -1274,7 +1274,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://yokohama.art.museum/event/monotype01/",
-      "fetchedAt": "2026-12-31T20:47:15+09:00"
+      "fetchedAt": "2027-01-01T21:00:28+09:00"
     },
     {
       "id": "yokohama_museum-ced56058b9d6",
@@ -1314,7 +1314,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://yokohama.art.museum/event/concrete/",
-      "fetchedAt": "2026-12-31T20:47:15+09:00"
+      "fetchedAt": "2027-01-01T21:00:28+09:00"
     },
     {
       "id": "yokohama_museum-57723e053ebf",
@@ -1353,7 +1353,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://yokohama.art.museum/event/familyprogram270211/",
-      "fetchedAt": "2026-12-31T20:47:15+09:00"
+      "fetchedAt": "2027-01-01T21:00:28+09:00"
     },
     {
       "id": "hakkeijima-45d2f6ed7d31",
@@ -1392,7 +1392,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.seaparadise.co.jp/ps/4527/index_3_2_2.html",
-      "fetchedAt": "2026-12-31T20:47:16+09:00"
+      "fetchedAt": "2027-01-01T21:00:29+09:00"
     },
     {
       "id": "hakkeijima-cc75350324a1",
@@ -1431,7 +1431,7 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.seaparadise.co.jp/ps/4527/index_3_2_2_1.html",
-      "fetchedAt": "2026-12-31T20:47:16+09:00"
+      "fetchedAt": "2027-01-01T21:00:29+09:00"
     },
     {
       "id": "hakkeijima-c158a0026b56",
@@ -1470,7 +1470,46 @@
       "registrationRequired": null,
       "registrationDeadline": null,
       "url": "https://www.seaparadise.co.jp/ps/event/dolphinyoga.html",
-      "fetchedAt": "2026-12-31T20:47:16+09:00"
+      "fetchedAt": "2027-01-01T21:00:29+09:00"
+    },
+    {
+      "id": "yokohama_kanko-a01fde928285",
+      "title": "【市民病院】市民公開講座「がんとともに生きる」",
+      "description": "市民病院では、市民の皆さんを対象とした公開講座を定期的に開催しています。 今回のテーマは、 いつまでも自分らしく がんとともに生きる ～治療だけではない生活の質（QOL）を守る新常識～ です。 医療の進歩により、日常生活を維持しながら治療を続ける患者さんも多くなっています。 がんになっても、自分らしい生活を続けるために。 仕事との両立、身体機能の維持、緩和ケアや将来への備えなど、診断直後から治療中",
+      "source": {
+        "id": "yokohama_kanko",
+        "name": "横浜市 観光・イベントカレンダー",
+        "url": "https://www.city.yokohama.lg.jp/kanko-bunka/kanko-event/eventannai/calendar/list_calendar.html"
+      },
+      "venue": {
+        "name": "市民病院管理棟４階大講堂 ※市営バス「宮ケ谷」バス停で下車いただくと、目の前の建物が管理棟です。",
+        "address": "市民病院管理棟４階大講堂 ※市営バス「宮ケ谷」バス停で下車いただくと、目の前の建物が管理棟です。 （「市民病院」「三ツ沢総合グランド入口」バス停からも歩いてお越しいただけます。）",
+        "ward": null,
+        "lat": null,
+        "lon": null
+      },
+      "dates": [
+        {
+          "start": "2027-01-15T00:00:00+09:00",
+          "end": null
+        }
+      ],
+      "ageMin": 0,
+      "ageMax": 99,
+      "ageText": "どなたでもご参加いただけます。 （感染防止のためマスク着用にご協力ください。）",
+      "price": {
+        "type": "free",
+        "amount": 0,
+        "text": "無料"
+      },
+      "indoor": null,
+      "categories": [
+        "体験"
+      ],
+      "registrationRequired": true,
+      "registrationDeadline": null,
+      "url": "https://www.city.yokohama.lg.jp/kanko-bunka/kanko-event/eventannai/kyoku-sagasu/byoin/20270115ymch.html",
+      "fetchedAt": "2027-01-01T21:00:34+09:00"
     },
     {
       "id": "yokohama_kanko-48e30af6e277",
@@ -1509,7 +1548,46 @@
       "registrationRequired": true,
       "registrationDeadline": null,
       "url": "https://www.city.yokohama.lg.jp/kanko-bunka/kanko-event/eventannai/kyoku-sagasu/shigen/hotel_zoorasia.html",
-      "fetchedAt": "2026-12-31T20:47:20+09:00"
+      "fetchedAt": "2027-01-01T21:00:35+09:00"
+    },
+    {
+      "id": "yokohama_kanko-8e85f6eb6ba7",
+      "title": "初めてのおすし教室",
+      "description": "市場の新鮮な魚介類を使用した初めてのおすし教室を実施します。 教室の最後には自分で調理した料理を味わって、「できた！」という達成感も得られます。 お家で簡単にできるおすしの作り方を習ってみませんか？ 開催日 2027年1月30日",
+      "source": {
+        "id": "yokohama_kanko",
+        "name": "横浜市 観光・イベントカレンダー",
+        "url": "https://www.city.yokohama.lg.jp/kanko-bunka/kanko-event/eventannai/calendar/list_calendar.html"
+      },
+      "venue": {
+        "name": "横浜市中央卸売市場本場市場センタービル",
+        "address": "横浜市中央卸売市場本場市場センタービル （横浜市神奈川区山内町1）",
+        "ward": "神奈川区",
+        "lat": null,
+        "lon": null
+      },
+      "dates": [
+        {
+          "start": "2027-01-30T00:00:00+09:00",
+          "end": null
+        }
+      ],
+      "ageMin": 0,
+      "ageMax": 99,
+      "ageText": "小学4年生以上からどなたでも参加可能 ※中学生以下の方は保護者の方と一緒にご参加ください。 ※応募多数の場合は抽選となります。",
+      "price": {
+        "type": "paid",
+        "amount": 4000,
+        "text": "有料 費用詳細 一人　4,000円 ※当日現金でお支払いください。 ※お子様も同料金です。"
+      },
+      "indoor": true,
+      "categories": [
+        "体験"
+      ],
+      "registrationRequired": true,
+      "registrationDeadline": null,
+      "url": "https://www.city.yokohama.lg.jp/kanko-bunka/kanko-event/eventannai/kyoku-sagasu/keizai/sushi-kyousitu.html",
+      "fetchedAt": "2027-01-01T21:00:36+09:00"
     }
   ]
 }
